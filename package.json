@@ -1,0 +1,9 @@
+{
+  "name": "basic-info-site",
+  "version": "1.0.0",
+  "description": "A basic site to practice backend integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
